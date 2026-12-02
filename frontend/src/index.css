@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-canvas text-slate-100 font-sans text-base leading-relaxed min-h-screen;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display tracking-tight text-white;
+  }
+
+  /* Accessible focus indicators for keyboard navigation */
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-electric-400;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-surface/75 backdrop-blur-xl border border-white/10 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-elevated/60 backdrop-blur-lg border border-white/10 rounded-2xl transition-colors duration-200;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-electric-400 via-blue-300 to-violet-400 bg-clip-text text-transparent;
+  }
+}
